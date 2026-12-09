@@ -93,7 +93,6 @@ curl -L https://raw.githubusercontent.com/wujinchi12/dsh-chat-bridge/main/SKILL.
 
 - 任何凭证、App Secret、token（全部脱敏）
 - 完整的可运行插件代码（只有接口契约和关键片段——代码要贴着你的环境和 DSH 版本长）
-- 你的个人路径、账号、网络信息
 
 ## 维护提醒
 
